@@ -1,0 +1,19 @@
+name: GojoVIPKits
+version: 1.0.0
+main: br.gojo.VipKits
+api-version: '1.21'
+softdepend: [LuckPerms]
+commands:
+  kitsvip:
+    description: Menu VIP
+  kitvip:
+    description: Resgatar kit
+permissions:
+  gojovipkits.ouro:
+    default: false
+  gojovipkits.dima:
+    default: false
+  gojovipkits.esmeralda:
+    default: false
+  gojovipkits.netherite:
+    default: false
