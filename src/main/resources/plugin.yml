@@ -17,3 +17,5 @@ permissions:
     default: false
   gojovipkits.netherite:
     default: false
+  gojovipkits.picareta:
+    default: false
